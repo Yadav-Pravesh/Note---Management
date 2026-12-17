@@ -1,0 +1,1 @@
+ALTER TABLE notes ADD COLUMN category VARCHAR(24) NOT NULL DEFAULT 'personal';
